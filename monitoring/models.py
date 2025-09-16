@@ -10,7 +10,7 @@ class Metric(models.Model):
     response_time_ms = models.FloatField()
     request_size = models.PositiveIntegerField()
     response_size = models.BigIntegerField()
-    user_id = models.CharField(unique=True, null=True, max_length=150)
+    user_id = models.CharField(null=True, blank=True, max_length=150)
     query_count = models.IntegerField()
     query_time_ms = models.FloatField()
 
